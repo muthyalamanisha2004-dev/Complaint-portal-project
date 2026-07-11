@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <h1 align="center">Smart Campus Complaint System</h1>
 
 <div align="center">
@@ -654,3 +655,6 @@ Contributions are welcome! Please follow these steps:
 ⭐ Star this repo if you find it helpful!
 
 </div>
+=======
+# Complaint-portal-project
+>>>>>>> 7d1085306f9dc9d402b1180d81398780e4a7e984
